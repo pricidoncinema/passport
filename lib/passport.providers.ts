@@ -21,7 +21,7 @@ export function createPassportAsyncOptionsProvider(
 		provide: PASSPORT_OPTIONS,
 		useFactory: async (...args: any[]) => {
 			const resolved = await options.useFactory!(...args)
-			if (!resolved || typeof resolved !== 'string') {
+			if (!resolved || typeof resolved.secretKey !== 'string') {
 				throw new Error(
 					'[PassportModule] "secretKey" is required and must be a string'
 				)
