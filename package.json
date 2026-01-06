@@ -1,0 +1,33 @@
+{
+  "name": "@pricidoncinema/passport",
+  "version": "1.0.0",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "format": "prettier --write \"lib/**/*.ts\""
+  },
+  "keywords": [],
+  "license": "ISC",
+  "type": "commonjs",
+  "description": "Lightweight PricidonCinema authentication library",
+  "devDependencies": {
+    "@pricidoncinema/core": "^1.0.3",
+    "@types/node": "^25.0.3",
+    "prettier": "^3.7.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.1.11",
+    "@nestjs/core": "^11.1.11",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
+  }
+}
